@@ -3,7 +3,7 @@ import os
 from codecs import open
 from shutil import rmtree
 
-from setuptools import setup
+from setuptools import find_packages, setup
 
 package = 'generator'
 python_requires = ">=3.10"
@@ -50,5 +50,5 @@ setup(
         'Programming Language :: Python :: 3.11',
         'Programming Language :: Python :: 3.12',
     ],
-    entry_points={'console_scripts': ['generator=generator.__main__:process_template']},
+    entry_points={'console_scripts': ['generator=generator.__main__:main']},
 )
