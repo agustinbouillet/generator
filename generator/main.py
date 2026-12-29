@@ -1,5 +1,6 @@
 import hashlib
 import json
+import re
 import sys
 from itertools import chain
 from pathlib import Path
@@ -38,6 +39,10 @@ def sass(entries):
     """
     for entry in entries:
         run_sass(entry)
+
+
+def name_replace(value):
+    return re.sub(r'[^a-zA-Z0-9]', '_', value)
 
 
 def html(entries):
@@ -96,7 +101,7 @@ def directory_files(path, extension=None):
             files.append([
                 [
                     f'{dest}/{p.name}',
-                    '_'.join(x for x in (prefix, p.stem, suffix) if x),
+                    '_'.join(x for x in (prefix, name_replace(p.stem), suffix) if x),
                 ]
                 for p in archivos_carpeta
             ])
