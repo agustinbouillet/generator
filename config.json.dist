@@ -1,24 +1,24 @@
 {
     "templates": [
-        ["../src/tpl/template.txt", "../compiled.txt"]
+        ["./src/tpl/template.txt", "./compiled.txt"]
     ],
     "scope": "mecon",
     "compressors": {
         "js": [{
-            "sources": ["../src/js"],
-            "dest": "../dist/js",
+            "sources": ["./src/js"],
+            "dest": "./dist/js",
             "prefix": "",
             "suffix": "js"
         }],
         "html": [{
-            "sources": ["../src/html"],
-            "dest": "../dist/html",
+            "sources": ["./src/html"],
+            "dest": "./dist/html",
             "prefix": "",
             "suffix": "html"
         }],
         "scss": [{
-            "sources": ["../src/scss"],
-            "dest": "../dist/css",
+            "sources": ["./src/scss"],
+            "dest": "./dist/css",
             "prefix": "",
             "suffix": "css"
         }]

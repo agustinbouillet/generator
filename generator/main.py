@@ -162,7 +162,7 @@ def process_template(config_path='./config.json'):
     sass(files_scss['group'])
     html(files_html['group'])
 
-    files = chain(files_js['files'], files_scss['files'], files_html['files'])
+    files = list(chain(files_js['files'], files_scss['files'], files_html['files']))
 
     # Datos de sustitución: id único por scope y carpeta actual
     current_dir_name = Path.cwd().name
