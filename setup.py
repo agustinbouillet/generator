@@ -30,7 +30,8 @@ setup(
     author_email=about['__author_email__'],
     url=about['__url__'],
     license=about['__license__'],
-    packages=[package],
+    #packages=[package],
+    packages=find_packages(include=['generator', 'generator.*']),
     package_data={
         '': ['LICENSE'],
     },
