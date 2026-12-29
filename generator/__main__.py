@@ -1,5 +1,5 @@
 import argparse
-from main import process_template
+from generator.main import process_template
 
 
 def main(argv=None) -> int:
