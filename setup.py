@@ -50,5 +50,5 @@ setup(
         'Programming Language :: Python :: 3.11',
         'Programming Language :: Python :: 3.12',
     ],
-    entry_points={'console_scripts': ['generator=generator.__main__:main']},
+    entry_points={'console_scripts': ['generator=generator.__main__:process_template']},
 )

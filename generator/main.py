@@ -131,7 +131,7 @@ def read_text(path):
         return None
 
 
-def process_template(config_path: str):
+def process_template(config_path='./config.json'):
     """Procesa las plantillas indicadas en un archivo de configuración.
 
     Comprime los archivos js, scss y html, carga su contenido y genera
