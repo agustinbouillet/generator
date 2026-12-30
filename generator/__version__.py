@@ -7,4 +7,4 @@ __description__ = ('permite organizar un directorio y compliar la información c
 __url__ = 'https://github.com/agustinbouillet/generator'
 __license__ = 'MIT'
 __copyright__ = f'Agustín Bouillet {datetime.now().year}'
-__version__ = '1.0.03'
+__version__ = '1.0.04'
