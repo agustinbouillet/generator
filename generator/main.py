@@ -181,7 +181,10 @@ def process_template(config_path='./config.json'):
         with open(config_path, 'r', encoding='utf-8') as conf_file:
             config = json.load(conf_file)
     except (OSError, json.JSONDecodeError) as e:
-        print(f"Error al leer el archivo de configuración: {e}", file=sys.stderr)
+        print(
+            f"Error al leer el archivo de configuración: {e}", 
+            file=sys.stderr
+        )
         return
 
     # Claves obligatorias del JSON; un mensaje claro si falta alguna
@@ -206,11 +209,13 @@ def process_template(config_path='./config.json'):
     sass(files_scss['group'])
     html(files_html['group'])
 
-    files = list(chain(files_js['files'], files_scss['files'], files_html['files']))
+    files = list(
+        chain(files_js['files'], files_scss['files'], files_html['files']))
 
     # Datos de sustitución: id único por scope y carpeta actual
     current_dir_name = Path.cwd().name
     data = {'id': f'{scope}__{hash_sha256(current_dir_name)[-20:]}'}
+    data.update(config.get('data', {}))
 
     # Carga el contenido de cada archivo con su clave
     for origen, clave in files:
